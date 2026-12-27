@@ -1,0 +1,20 @@
+# Zmienne środowiskowe (hasła!)
+.env
+
+# Środowisko wirtualne Pythona
+venv/
+.venv/
+env/
+
+# Cache Pythona i pytesta
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Lokalne dane z Dockera/bazy (jeśli używasz bind mount)
+data/
+
+# Edytory i system
+.vscode/
+.idea/
+.DS_Store
