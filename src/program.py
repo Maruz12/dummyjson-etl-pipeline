@@ -5,10 +5,9 @@ import psycopg2
 from psycopg2.extras import execute_values
 from dotenv import load_dotenv
 
-def extract(url):
+def extract(url, limit=30):
     data = []
     skip = 0
-    limit = 30
     while True:
         paramas = {"limit" : limit, "skip" : skip}
         response = requests.get(url, params=paramas, timeout=10)
